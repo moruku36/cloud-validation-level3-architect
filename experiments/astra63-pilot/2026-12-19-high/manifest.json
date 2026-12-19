@@ -1,6 +1,6 @@
 {
-  "trial": "ASTRA63-HIGH-01",
-  "locked_at": "2026-12-19T20:25:35.474179+09:00",
+  "trial": "ASTRA63-HIGH-02",
+  "locked_at": "2026-12-19T20:34:54.863112+09:00",
   "base_commit": "c5c4e70b2cb5d3d0a365340d99b0efe55abce20f",
   "source": "experiments/opus55-pilot/2026-10-21-high/packages",
   "source_sha256": {
@@ -69,5 +69,12 @@
     "p0": "none (answer and adoption assessed separately)",
     "report_also": "strictly greater than 80",
     "promising": "all conditions met; no second run"
+  },
+  "interruption": {
+    "previous": "ASTRA63-HIGH-01",
+    "status": "Aborted on server restart before designer completion. Only part 1 of 3 was persisted. No freeze, evaluation, or score. Raw fragment preserved as text.",
+    "partial_sha256": "9dc2ae47656458c892ddc075aa56220e544a93cc690744023f2d84d793d1e037",
+    "manifest_sha256": "c9210397e48fa666387ba02fcf918cacc1264536b30966fbc7d718e12ff2d573",
+    "decision": "Replacement trial authorized after interruption. Same inputs, separate fresh designer. No fragment or feedback shared. No selection on scores."
   }
 }
