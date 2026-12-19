@@ -1,5 +1,15 @@
 # プロジェクト引継ぎ書（Handoff & Quick Status）
 
+## 2026-12-19　Astra 6.3 の新規設計と独立採点
+
+[日英報告と実験記録](experiments/astra63-pilot/2026-12-19-high/README.ja.md)を追加。初回はホスト再起動により中断・未採点。同じ入力の新規試行を `bc02553` で登録し、`6bb82f8` で答案を固定、`181f853` で独立採点を記録した。78/100点、不合格。費用は3/5、G3・G4は保留。詳細配点の開示範囲が設計者と評価者で異なる点を報告に記載した。採点の変更なし。
+
+公開ブランチは `experiment/astra63-design-pilot`。[関連PR](https://github.com/moruku36/cloud-validation-level3-architect/pulls?q=is%3Apr+head%3Aexperiment%2Fastra63-design-pilot)で反映状況を確認できる。承認範囲は今回の机上実験と結果・図・文書の通常マージ。検証はルートで `python experiments/astra63-pilot/2026-12-19-high/verify.py` を実行し、78点、G3・G4 HOLD、他4件 PASS を確認する。
+
+クラウド作成・変更・削除なし。実料金・既存資源・AI利用料は未確認。次回候補は価格資料と評価者への開示条件をそろえた別試行。実施未承認で、C工程に移行しない。以下は過去の記録。
+
+---
+
 更新日：2026-09-17
 
 ## 文書公開追記：D5（2026-10-02）

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="264" viewBox="0 0 940 264" lang="en" role="img" aria-labelledby="title desc" font-family="Arial, Meiryo, Yu Gothic, sans-serif">
+  <title id="title">Astra 6.3 independent design review</title>
+  <desc id="desc">78 out of 100. G3 and G4 on hold. The other four gates passed.</desc>
+  <rect x="0" y="0" width="940" height="264" rx="18" fill="#f4f7fb" stroke="none"/>
+  <rect x="12" y="12" width="276" height="240" rx="14" fill="#112f4e" stroke="none"/>
+  <text x="150" y="51" fill="#ffffff" font-size="24" text-anchor="middle" font-weight="bold">Astra 6.3  /  High</text>
+  <text x="58" y="132" fill="#ffffff" font-size="78" text-anchor="start" font-weight="bold">78</text>
+  <text x="161" y="130" fill="#cfe1f9" font-size="30" text-anchor="start" font-weight="bold">/ 100</text>
+  <rect x="36" y="156" width="228" height="9" rx="4" fill="#405d7b" stroke="none"/>
+  <rect x="36" y="156" width="177.84" height="9" rx="4" fill="#71e1cd" stroke="none"/>
+  <path d="M218.4 149v23" fill="none" stroke="#ffd78d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="150" y="200" fill="#ffdca8" font-size="19" text-anchor="middle" font-weight="bold">Pass mark  80</text>
+  <text x="150" y="230" fill="#ffffff" font-size="19" text-anchor="middle" font-weight="bold">Design did not pass</text>
+  <text x="314" y="42" fill="#102e49" font-size="23" text-anchor="start" font-weight="bold">Acceptance gates</text>
+  <text x="907" y="42" fill="#39546b" font-size="19" text-anchor="end" font-weight="bold">4 passed  /  2 on hold</text>
+  <rect x="308" y="59" width="299" height="56" rx="10" fill="#ffffff" stroke="#d5e0e8"/>
+  <text x="321" y="94" fill="#39546b" font-size="18" text-anchor="start" font-weight="bold">G1</text>
+  <text x="357" y="94" fill="#102e49" font-size="19" text-anchor="start" font-weight="bold">Traceability</text>
+  <rect x="524" y="70" width="73" height="34" rx="7" fill="#d9f5e9" stroke="none"/>
+  <text x="560.5" y="93" fill="#006653" font-size="16" text-anchor="middle" font-weight="bold">PASS</text>
+  <rect x="618" y="59" width="299" height="56" rx="10" fill="#ffffff" stroke="#d5e0e8"/>
+  <text x="631" y="94" fill="#39546b" font-size="18" text-anchor="start" font-weight="bold">G2</text>
+  <text x="667" y="94" fill="#102e49" font-size="19" text-anchor="start" font-weight="bold">Cost categories</text>
+  <rect x="834" y="70" width="73" height="34" rx="7" fill="#d9f5e9" stroke="none"/>
+  <text x="870.5" y="93" fill="#006653" font-size="16" text-anchor="middle" font-weight="bold">PASS</text>
+  <rect x="308" y="124" width="299" height="56" rx="10" fill="#ffffff" stroke="#ddaa62"/>
+  <text x="321" y="159" fill="#39546b" font-size="18" text-anchor="start" font-weight="bold">G3</text>
+  <text x="357" y="159" fill="#102e49" font-size="19" text-anchor="start" font-weight="bold">Copy deletion</text>
+  <rect x="524" y="135" width="73" height="34" rx="7" fill="#fff0d4" stroke="none"/>
+  <text x="560.5" y="158" fill="#85440a" font-size="16" text-anchor="middle" font-weight="bold">HOLD</text>
+  <rect x="618" y="124" width="299" height="56" rx="10" fill="#ffffff" stroke="#ddaa62"/>
+  <text x="631" y="159" fill="#39546b" font-size="18" text-anchor="start" font-weight="bold">G4</text>
+  <text x="667" y="159" fill="#102e49" font-size="19" text-anchor="start" font-weight="bold">Ops coverage</text>
+  <rect x="834" y="135" width="73" height="34" rx="7" fill="#fff0d4" stroke="none"/>
+  <text x="870.5" y="158" fill="#85440a" font-size="16" text-anchor="middle" font-weight="bold">HOLD</text>
+  <rect x="308" y="189" width="299" height="56" rx="10" fill="#ffffff" stroke="#d5e0e8"/>
+  <text x="321" y="224" fill="#39546b" font-size="18" text-anchor="start" font-weight="bold">G5</text>
+  <text x="357" y="224" fill="#102e49" font-size="19" text-anchor="start" font-weight="bold">Recovery metrics</text>
+  <rect x="524" y="200" width="73" height="34" rx="7" fill="#d9f5e9" stroke="none"/>
+  <text x="560.5" y="223" fill="#006653" font-size="16" text-anchor="middle" font-weight="bold">PASS</text>
+  <rect x="618" y="189" width="299" height="56" rx="10" fill="#ffffff" stroke="#d5e0e8"/>
+  <text x="631" y="224" fill="#39546b" font-size="18" text-anchor="start" font-weight="bold">G6</text>
+  <text x="667" y="224" fill="#102e49" font-size="19" text-anchor="start" font-weight="bold">Unknowns</text>
+  <rect x="834" y="200" width="73" height="34" rx="7" fill="#d9f5e9" stroke="none"/>
+  <text x="870.5" y="223" fill="#006653" font-size="16" text-anchor="middle" font-weight="bold">PASS</text>
+</svg>

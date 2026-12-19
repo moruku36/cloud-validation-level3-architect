@@ -1,0 +1,12 @@
+category,weight,rating_1_to_5,weighted_points,human_rating_1_to_5,evidence_in_answer,deficiencies
+要件理解,15,4,12,,design.md §1–4・design-04.md V1/V11/V12,24件を回答・判断・検証・結果に接続し仮定と期限を明示。ただしV1が入力2記載の配点・閾値まで取得待ちとした。介入回数・時間の引継ぎ欄も不足
+Architecture妥当性,15,4,12,,design-02.md D1–D4・design-04.md V1/V7,3社で同じ機能・冗長性・体制を比較し整合性と通信境界を明示。空群退避に制御APIが必要で単一TG代替との比較検証条件が粗い
+Security・IAM,10,4,8,,design-02.md D2/D4–D6/D9・design-04.md V4/V11,人と処理の権限分離・秘密更新・監査・拒否試験が具体的。送信先制限と例外時の未加工ログ・監査対応表の消去管理に詰めが残る
+Availability,10,4,8,,design-02.md D2/D7・design-04.md V5/V7,月間の欠測上下限と障害ごとの安定窓を明示。基盤全面停止・制御面停止時に残る経路の容量や切替所要の裏付けは薄い
+Scalability,5,5,5,,design.md §4・design-02.md D3/D10・design-03.md K4・design-04.md V3/V10,CPU時間・接続枠・瞬間増強と常設費を数量化し登録者増を独立試験。安全処理量rと実データ分布は未検証
+Cost,10,3,6,,design-03.md K1–K5・design-04.md V9,同条件の積上げと増減感度は具体的。全単価が仮置きで出典・確認日なし。最小SKUやフル復元月の追加額を含む実効上限を判断できない
+Operations,10,3,6,,design-02.md D7–D9・design-04.md V6/V11/V12,担当と周期・副担当訓練・夜間無応答試験を定義。所要工数と兼務余力・不在時の二者承認確保・応答不能時の引継ぎ期限が不明
+Backup・DR,10,4,8,,design-02.md D6・design-03.md K5・design-04.md V4/V7/V8,復旧時計・欠損照合・隔離再消去・正常更新救済・地域喪失限界を具体化。再適用に必要な変更履歴の内容と独立台帳自体の復旧・失効確認が不足
+Observability,5,5,5,,design-02.md D5/D7・design-03.md K2・design-04.md V3/V5/V6,二拠点外形・依存別警報・欠測の上下限・暦月別停止予算と通知訓練が対応。抽出率と警報閾値の実運用適合は未確認
+Complexity,5,4,4,,design-02.md D1–D4/D8/D9・design-04.md V11,単一アプリと常駐処理に集約し方式別の保守差を説明。独自の振分制御と会員認証を維持する追加負担の比較が定性的
+Vendor lock-in・移行性,5,4,4,,design-02.md D10・design-04.md V11,固有依存・再暗号化・逆同期・撤去まで追跡。二重稼働期間と再登録・変換の工数見積は残る

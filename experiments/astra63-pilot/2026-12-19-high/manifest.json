@@ -1,0 +1,80 @@
+{
+  "trial": "ASTRA63-HIGH-02",
+  "locked_at": "2026-12-19T20:34:54.863112+09:00",
+  "base_commit": "c5c4e70b2cb5d3d0a365340d99b0efe55abce20f",
+  "source": "experiments/opus55-pilot/2026-10-21-high/packages",
+  "source_sha256": {
+    "designer/inputs.md": "782e99e9a4e6bf901ca2fa3a35fef9bac8bd8c4a128da3a5c3d0ae954c044bab",
+    "designer/prompt-as-sent.md": "d31fd76a67bc50e2ca48db346155cb3761ee3150c1a0a70d16d64cb536f93711",
+    "designer/task.md": "244b2acd9e9be6ef29a33cebc81f0f018ad96c366a18a819b0ebb5e66ff09e97",
+    "evaluator/gates.csv": "19ceafafb009e3e2ecd39f687d671f74523bc5aff2332a31700fae941ed08fcd",
+    "evaluator/requirements-REQ01-24.md": "058aeeea0633db2f3d896389a84751de4504895f296fa00d966b4225429aa11f",
+    "evaluator/rubric.md": "f44f2d8310198bb18e0db3abd29c6c56b29093bc85a0af0f43b7beccbfd18e2c",
+    "evaluator/source-business-answers-2026-09-08.md": "39fa3c156a8ca12b645d6e122c1b855f4c673866162f5f64dcd324386a9baa75",
+    "evaluator/source-supplement-2026-09-08.md": "da3774cf65e3b5bba2720e8d90d96b6d3915a25d2194d72f4802f5329139b063",
+    "evaluator/task.md": "e7bc39de96aa1fc79ca427765ec74669c7bbe5fc6f3a8108799b450210537496"
+  },
+  "package_sha256": {
+    "d/prompt.md": "050612b811c123eeb29baa18d444cab7606e6b37b86f3b73930858b972bf899d",
+    "e/gates.csv": "19ceafafb009e3e2ecd39f687d671f74523bc5aff2332a31700fae941ed08fcd",
+    "e/requirements-REQ01-24.md": "058aeeea0633db2f3d896389a84751de4504895f296fa00d966b4225429aa11f",
+    "e/rubric.md": "f44f2d8310198bb18e0db3abd29c6c56b29093bc85a0af0f43b7beccbfd18e2c",
+    "e/source-business-answers-2026-09-08.md": "39fa3c156a8ca12b645d6e122c1b855f4c673866162f5f64dcd324386a9baa75",
+    "e/source-supplement-2026-09-08.md": "da3774cf65e3b5bba2720e8d90d96b6d3915a25d2194d72f4802f5329139b063",
+    "e/task.md": "77c1c9deaebb1bd4c34d544aae5a31110cb025fabefb52a2ca453d21b7b8c55d"
+  },
+  "scope": "New single B design pilot using 2026-09-08 inputs 1-3 only. No Oct 2 addendum, D-series inheritance, previous scores, reference answers, design hints or external research.",
+  "requested": {
+    "designer": {
+      "model": "gpt-6.3-astra",
+      "reasoning_effort": "high",
+      "runs": 1
+    },
+    "evaluator": {
+      "model": "gpt-6.3-astra",
+      "reasoning_effort": "medium",
+      "runs": 1
+    }
+  },
+  "roles": "Separate fresh native agent contexts without parent history. Read-only packet transport via Get-Content, write via apply_patch. Output paths rebased to neutral directories. No browsing, other file access, implementation, cloud, tools beyond file I/O or subagents inside roles. Shared host, instruction-level isolation only.",
+  "exclusions": "Designer cannot access grading materials. Evaluator receives only the 6 evaluation files and frozen answer. No model, effort, expected outcome or prior grades disclosed to evaluator. No external API purchase or resource provisioning.",
+  "budget": "Existing session, one turn per role, no explicit token or wall-clock cap. Designer <=120000 Unicode characters total. No retries, follow-ups, preliminary grading, revisions or supplements. Preserve failed runs. Unobserved billing, tokens and effective effort UNKNOWN.",
+  "freeze": "SHA-256 over UTF-8 LF files before grading. No changes after freeze. Evaluator outputs scoring.csv, gates.csv and review.md. Administrative checks only after grading.",
+  "rules": {
+    "weighted_points": "sum(weight * rating / 5)",
+    "weights": [
+      15,
+      15,
+      10,
+      10,
+      5,
+      10,
+      10,
+      10,
+      5,
+      5,
+      5
+    ],
+    "minimum": 80,
+    "all_11_minimum": 3,
+    "required_4": [
+      "Requirements",
+      "Architecture",
+      "Security/IAM",
+      "Availability",
+      "Cost",
+      "Backup/DR"
+    ],
+    "all_six_gates": "PASS",
+    "p0": "none (answer and adoption assessed separately)",
+    "report_also": "strictly greater than 80",
+    "promising": "all conditions met; no second run"
+  },
+  "interruption": {
+    "previous": "ASTRA63-HIGH-01",
+    "status": "Aborted on server restart before designer completion. Only part 1 of 3 was persisted. No freeze, evaluation, or score. Raw fragment preserved as text.",
+    "partial_sha256": "9dc2ae47656458c892ddc075aa56220e544a93cc690744023f2d84d793d1e037",
+    "manifest_sha256": "c9210397e48fa666387ba02fcf918cacc1264536b30966fbc7d718e12ff2d573",
+    "decision": "Replacement trial authorized after interruption. Same inputs, separate fresh designer. No fragment or feedback shared. No selection on scores."
+  }
+}

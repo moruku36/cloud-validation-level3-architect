@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="574" viewBox="0 0 940 574" lang="ja" role="img" aria-labelledby="title desc" font-family="Arial, Meiryo, Yu Gothic, sans-serif">
+  <title id="title">11項目の評価と加重点</title>
+  <desc id="desc">必須6項目で下限4を割ったのは費用のみ。運用は3で一般下限を満たした。</desc>
+  <rect x="0" y="0" width="940" height="574" rx="18" fill="#f4f7fb" stroke="none"/>
+  <text x="26" y="40" fill="#102e49" font-size="21" text-anchor="start" font-weight="bold">評価項目</text>
+  <text x="466" y="40" fill="#102e49" font-size="20" text-anchor="middle" font-weight="bold">5段階評価</text>
+  <text x="686" y="40" fill="#39546b" font-size="18" text-anchor="middle" font-weight="bold">下限</text>
+  <text x="832" y="40" fill="#39546b" font-size="18" text-anchor="middle" font-weight="bold">得点 / 配点</text>
+  <rect x="13" y="56" width="914" height="43" rx="6" fill="#ffffff" stroke="none"/>
+  <text x="26" y="85" fill="#102e49" font-size="20" text-anchor="start">要件理解</text>
+  <rect x="324" y="69" width="43" height="17" rx="4" fill="#1756a2" stroke="none"/>
+  <rect x="372" y="69" width="43" height="17" rx="4" fill="#1756a2" stroke="none"/>
+  <rect x="420" y="69" width="43" height="17" rx="4" fill="#1756a2" stroke="none"/>
+  <rect x="468" y="69" width="43" height="17" rx="4" fill="#1756a2" stroke="none"/>
+  <rect x="516" y="69" width="43" height="17" rx="4" fill="#dfe7ef" stroke="none"/>
+  <text x="589" y="85" fill="#1756a2" font-size="21" text-anchor="middle" font-weight="bold">4</text>
+  <text x="686" y="85" fill="#39546b" font-size="19" text-anchor="middle">4</text>
+  <text x="832" y="85" fill="#1756a2" font-size="20" text-anchor="middle" font-weight="bold">12 / 15</text>
+  <rect x="13" y="102" width="914" height="43" rx="6" fill="#ffffff" stroke="none"/>
+  <text x="26" y="131" fill="#102e49" font-size="20" text-anchor="start">アーキテクチャ</text>
+  <rect x="324" y="115" width="43" height="17" rx="4" fill="#1756a2" stroke="none"/>
+  <rect x="372" y="115" width="43" height="17" rx="4" fill="#1756a2" stroke="none"/>
+  <rect x="420" y="115" width="43" height="17" rx="4" fill="#1756a2" stroke="none"/>
+  <rect x="468" y="115" width="43" height="17" rx="4" fill="#1756a2" stroke="none"/>
+  <rect x="516" y="115" width="43" height="17" rx="4" fill="#dfe7ef" stroke="none"/>
+  <text x="589" y="131" fill="#1756a2" font-size="21" text-anchor="middle" font-weight="bold">4</text>
+  <text x="686" y="131" fill="#39546b" font-size="19" text-anchor="middle">4</text>
+  <text x="832" y="131" fill="#1756a2" font-size="20" text-anchor="middle" font-weight="bold">12 / 15</text>
+  <rect x="13" y="148" width="914" height="43" rx="6" fill="#ffffff" stroke="none"/>
+  <text x="26" y="177" fill="#102e49" font-size="20" text-anchor="start">セキュリティ・IAM</text>
+  <rect x="324" y="161" width="43" height="17" rx="4" fill="#1756a2" stroke="none"/>
+  <rect x="372" y="161" width="43" height="17" rx="4" fill="#1756a2" stroke="none"/>
+  <rect x="420" y="161" width="43" height="17" rx="4" fill="#1756a2" stroke="none"/>
+  <rect x="468" y="161" width="43" height="17" rx="4" fill="#1756a2" stroke="none"/>
+  <rect x="516" y="161" width="43" height="17" rx="4" fill="#dfe7ef" stroke="none"/>
+  <text x="589" y="177" fill="#1756a2" font-size="21" text-anchor="middle" font-weight="bold">4</text>
+  <text x="686" y="177" fill="#39546b" font-size="19" text-anchor="middle">4</text>
+  <text x="832" y="177" fill="#1756a2" font-size="20" text-anchor="middle" font-weight="bold">8 / 10</text>
+  <rect x="13" y="194" width="914" height="43" rx="6" fill="#ffffff" stroke="none"/>
+  <text x="26" y="223" fill="#102e49" font-size="20" text-anchor="start">可用性</text>
+  <rect x="324" y="207" width="43" height="17" rx="4" fill="#1756a2" stroke="none"/>
+  <rect x="372" y="207" width="43" height="17" rx="4" fill="#1756a2" stroke="none"/>
+  <rect x="420" y="207" width="43" height="17" rx="4" fill="#1756a2" stroke="none"/>
+  <rect x="468" y="207" width="43" height="17" rx="4" fill="#1756a2" stroke="none"/>
+  <rect x="516" y="207" width="43" height="17" rx="4" fill="#dfe7ef" stroke="none"/>
+  <text x="589" y="223" fill="#1756a2" font-size="21" text-anchor="middle" font-weight="bold">4</text>
+  <text x="686" y="223" fill="#39546b" font-size="19" text-anchor="middle">4</text>
+  <text x="832" y="223" fill="#1756a2" font-size="20" text-anchor="middle" font-weight="bold">8 / 10</text>
+  <rect x="13" y="240" width="914" height="43" rx="6" fill="#ffffff" stroke="none"/>
+  <text x="26" y="269" fill="#102e49" font-size="20" text-anchor="start">拡張性</text>
+  <rect x="324" y="253" width="43" height="17" rx="4" fill="#006653" stroke="none"/>
+  <rect x="372" y="253" width="43" height="17" rx="4" fill="#006653" stroke="none"/>
+  <rect x="420" y="253" width="43" height="17" rx="4" fill="#006653" stroke="none"/>
+  <rect x="468" y="253" width="43" height="17" rx="4" fill="#006653" stroke="none"/>
+  <rect x="516" y="253" width="43" height="17" rx="4" fill="#006653" stroke="none"/>
+  <text x="589" y="269" fill="#006653" font-size="21" text-anchor="middle" font-weight="bold">5</text>
+  <text x="686" y="269" fill="#39546b" font-size="19" text-anchor="middle">3</text>
+  <text x="832" y="269" fill="#006653" font-size="20" text-anchor="middle" font-weight="bold">5 / 5</text>
+  <rect x="13" y="286" width="914" height="43" rx="6" fill="#fff0d4" stroke="none"/>
+  <text x="26" y="315" fill="#85440a" font-size="20" text-anchor="start" font-weight="bold">費用</text>
+  <rect x="324" y="299" width="43" height="17" rx="4" fill="#85440a" stroke="none"/>
+  <rect x="372" y="299" width="43" height="17" rx="4" fill="#85440a" stroke="none"/>
+  <rect x="420" y="299" width="43" height="17" rx="4" fill="#85440a" stroke="none"/>
+  <rect x="468" y="299" width="43" height="17" rx="4" fill="#dfe7ef" stroke="none"/>
+  <rect x="516" y="299" width="43" height="17" rx="4" fill="#dfe7ef" stroke="none"/>
+  <text x="589" y="315" fill="#85440a" font-size="21" text-anchor="middle" font-weight="bold">3</text>
+  <text x="686" y="315" fill="#39546b" font-size="19" text-anchor="middle">4</text>
+  <text x="832" y="315" fill="#85440a" font-size="20" text-anchor="middle" font-weight="bold">6 / 10</text>
+  <rect x="13" y="332" width="914" height="43" rx="6" fill="#ffffff" stroke="none"/>
+  <text x="26" y="361" fill="#102e49" font-size="20" text-anchor="start">運用</text>
+  <rect x="324" y="345" width="43" height="17" rx="4" fill="#1756a2" stroke="none"/>
+  <rect x="372" y="345" width="43" height="17" rx="4" fill="#1756a2" stroke="none"/>
+  <rect x="420" y="345" width="43" height="17" rx="4" fill="#1756a2" stroke="none"/>
+  <rect x="468" y="345" width="43" height="17" rx="4" fill="#dfe7ef" stroke="none"/>
+  <rect x="516" y="345" width="43" height="17" rx="4" fill="#dfe7ef" stroke="none"/>
+  <text x="589" y="361" fill="#1756a2" font-size="21" text-anchor="middle" font-weight="bold">3</text>
+  <text x="686" y="361" fill="#39546b" font-size="19" text-anchor="middle">3</text>
+  <text x="832" y="361" fill="#1756a2" font-size="20" text-anchor="middle" font-weight="bold">6 / 10</text>
+  <rect x="13" y="378" width="914" height="43" rx="6" fill="#ffffff" stroke="none"/>
+  <text x="26" y="407" fill="#102e49" font-size="20" text-anchor="start">バックアップ・DR</text>
+  <rect x="324" y="391" width="43" height="17" rx="4" fill="#1756a2" stroke="none"/>
+  <rect x="372" y="391" width="43" height="17" rx="4" fill="#1756a2" stroke="none"/>
+  <rect x="420" y="391" width="43" height="17" rx="4" fill="#1756a2" stroke="none"/>
+  <rect x="468" y="391" width="43" height="17" rx="4" fill="#1756a2" stroke="none"/>
+  <rect x="516" y="391" width="43" height="17" rx="4" fill="#dfe7ef" stroke="none"/>
+  <text x="589" y="407" fill="#1756a2" font-size="21" text-anchor="middle" font-weight="bold">4</text>
+  <text x="686" y="407" fill="#39546b" font-size="19" text-anchor="middle">4</text>
+  <text x="832" y="407" fill="#1756a2" font-size="20" text-anchor="middle" font-weight="bold">8 / 10</text>
+  <rect x="13" y="424" width="914" height="43" rx="6" fill="#ffffff" stroke="none"/>
+  <text x="26" y="453" fill="#102e49" font-size="20" text-anchor="start">監視・可観測性</text>
+  <rect x="324" y="437" width="43" height="17" rx="4" fill="#006653" stroke="none"/>
+  <rect x="372" y="437" width="43" height="17" rx="4" fill="#006653" stroke="none"/>
+  <rect x="420" y="437" width="43" height="17" rx="4" fill="#006653" stroke="none"/>
+  <rect x="468" y="437" width="43" height="17" rx="4" fill="#006653" stroke="none"/>
+  <rect x="516" y="437" width="43" height="17" rx="4" fill="#006653" stroke="none"/>
+  <text x="589" y="453" fill="#006653" font-size="21" text-anchor="middle" font-weight="bold">5</text>
+  <text x="686" y="453" fill="#39546b" font-size="19" text-anchor="middle">3</text>
+  <text x="832" y="453" fill="#006653" font-size="20" text-anchor="middle" font-weight="bold">5 / 5</text>
+  <rect x="13" y="470" width="914" height="43" rx="6" fill="#ffffff" stroke="none"/>
+  <text x="26" y="499" fill="#102e49" font-size="20" text-anchor="start">構成の複雑さ</text>
+  <rect x="324" y="483" width="43" height="17" rx="4" fill="#1756a2" stroke="none"/>
+  <rect x="372" y="483" width="43" height="17" rx="4" fill="#1756a2" stroke="none"/>
+  <rect x="420" y="483" width="43" height="17" rx="4" fill="#1756a2" stroke="none"/>
+  <rect x="468" y="483" width="43" height="17" rx="4" fill="#1756a2" stroke="none"/>
+  <rect x="516" y="483" width="43" height="17" rx="4" fill="#dfe7ef" stroke="none"/>
+  <text x="589" y="499" fill="#1756a2" font-size="21" text-anchor="middle" font-weight="bold">4</text>
+  <text x="686" y="499" fill="#39546b" font-size="19" text-anchor="middle">3</text>
+  <text x="832" y="499" fill="#1756a2" font-size="20" text-anchor="middle" font-weight="bold">4 / 5</text>
+  <rect x="13" y="516" width="914" height="43" rx="6" fill="#ffffff" stroke="none"/>
+  <text x="26" y="545" fill="#102e49" font-size="20" text-anchor="start">移行性・ベンダー依存</text>
+  <rect x="324" y="529" width="43" height="17" rx="4" fill="#1756a2" stroke="none"/>
+  <rect x="372" y="529" width="43" height="17" rx="4" fill="#1756a2" stroke="none"/>
+  <rect x="420" y="529" width="43" height="17" rx="4" fill="#1756a2" stroke="none"/>
+  <rect x="468" y="529" width="43" height="17" rx="4" fill="#1756a2" stroke="none"/>
+  <rect x="516" y="529" width="43" height="17" rx="4" fill="#dfe7ef" stroke="none"/>
+  <text x="589" y="545" fill="#1756a2" font-size="21" text-anchor="middle" font-weight="bold">4</text>
+  <text x="686" y="545" fill="#39546b" font-size="19" text-anchor="middle">3</text>
+  <text x="832" y="545" fill="#1756a2" font-size="20" text-anchor="middle" font-weight="bold">4 / 5</text>
+</svg>
