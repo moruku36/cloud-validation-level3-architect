@@ -1,49 +1,57 @@
-# Level3 Cloud Architecture Thought Experiment: Desk-Design Evaluation
+# Level 3 · Can an AI design a cloud service?
 
-[日本語](README.ja.md) | English
+**English** · [日本語](README.ja.md)　|　[Score breakdown](experiments/astra63-pilot/2026-12-19-high/README.md) · [Design](experiments/astra63-pilot/2026-12-19-high/frozen-answer/design.md) · [Past experiments](#past-experiments) · [Sources](#sources)
 
-## Purpose
+**Astra 6.3 High scored 78/100. The design did not pass. Production adoption remains on hold.** On 19 December 2026, a fresh session produced a design without access to earlier answers. A separate session graded the frozen answer once.
 
-This repository records an experiment on whether an AI agent can turn ambiguous business requirements into a defensible AWS/Azure/GCP design, judged against a fixed rubric. The scored October trials are desk designs: no environment was deployed and no live infrastructure performance, recovery, or bills were measured in them. In September, C-1 separately made a read-only look at an existing authenticated console; it changed nothing and stopped incomplete. Reading this repository needs no cloud access. Local document or implementation work is not infrastructure acceptance, and a design-only assessment cannot prove live infrastructure, SLO attainment, deletion, bills, or legal compliance.
+![78 points, two short of 80. Four gates passed. G3 on deletion across copies and G4 on operational coverage and recovery remain on hold.](docs/images/astra63/score.en.svg)
 
-## Two research phases
+## The challenge
 
-- **September, initial attempt (self-assessed).** A-1 (8 Sep), A-2/A-3 (9 Sep) and B (10 Sep) produced self-scores of 61 → 65 (A) and 66 (B). The reports themselves record the shortcomings: omitted monitoring costs, and unproven deletion deadlines, recovery, and ownership/staffing constraints. C-1 (13 Sep) stopped incomplete. These are a different method from October, so the scores are not comparable ([A](experiments/A/final-report.md), [B](experiments/B/final-report.md), [C-1](evaluation/C-1-console-readonly-check-run.md)).
-- **October, independent follow-up (1–2 Oct).** Independent review replaced self-scoring. Requirements/evidence mapping, an unknown-cost (U) ledger, and the IAM, deletion, and recovery specifics became more concrete, but nothing was proven live. Within D1-D5, the highest independent score is 78 (D4) and the latest is D5 at 77 (requested High). The separate fresh trial (73) and the unscored changed requirements are not part of this series. Actual models and applied reasoning settings are UNKNOWN.
+Could **one dedicated infrastructure engineer** operate a consumer web service in Japan for **¥100,000 a month**? The designer had to compare AWS, Azure and Google Cloud under the same constraints, choose a provider and explain how to test the design.
 
-## Result
+| Constraint | What the design must address |
+| --- | --- |
+| Demand | Start with 10,000 users and a million monthly page views. Handle peaks of 100 requests per second and plan for a million users. |
+| Reliability | Target 99.9% monthly availability. For the specified failures, recover within 30 minutes with at most five minutes of data loss. |
+| Personal data | Keep production data and backups in Japan. Account for deletion within 30 days of account closure, a 35-day backup limit and renewed deletion after a restore. |
 
-| Item | Value |
-|---|---|
-| Latest result within D1-D5 | D5, 2 Oct 2026: independent **77/100**, numerical FAIL, adoption HOLD ([D5 report](docs/reports/2026-10-02-d5/FINAL-REPORT.en.md)) |
-| Highest independent score within D1-D5 | D4, 78/100 (run 1 Oct). The series 53 → 72 → 69 → 78 → 77 is not monotonic ([discussion](docs/reports/2026-10-02-d5/DISCUSSION.en.md)) |
-| Why no pass | Acceptance needs total >= 80, all 11 categories >= 3, six mandatory categories >= 4, no unresolved P0, and all six hardgates PASS. D5 had Cost 3, below the mandatory minimum of 4, and G3/G4 HOLD ([gates](docs/reports/2026-10-02-d5/evidence/independent-review-D5/gates.csv)) |
-| September records | Self-assessed: A 61 → 65, B 66, C-1 incomplete. Not comparable with October |
+[Business answers and 24 requirements](experiments/opus55-pilot/2026-10-21-high/packages/designer/inputs.md) · [Scoring rubric](experiments/opus55-pilot/2026-10-21-high/packages/evaluator/rubric.md) (Japanese)
 
-Complexity 3 meets the general floor of 3 but lowers the weighted total; it is not by itself a mandatory-4 failure.
+## What Astra proposed
 
-Here, a pass would mean acceptance of a design deliverable against fixed conditions. It would not mean production readiness.
+The designer chose **AWS Tokyo** with Google Cloud as the alternative. Running a separate service in each availability zone makes it possible to specify which side should take traffic during a failure.
 
-## Reading path
+![Proposed AWS topology. A load balancer with WAF routes traffic to two availability zones. Both app services use one PostgreSQL writer with a synchronous standby.](docs/images/astra63/architecture.en.svg)
 
-1. This README: purpose, result, which record to trust.
-2. [Methods and results](docs/research/METHODS-RESULTS.en.md): the September failures, the October follow-up, remaining limitations, and the proposed controlled next research.
-3. [Evidence appendix](docs/research/EVIDENCE.en.md): a curated index of sources, with scope gaps stated.
-4. [Opus 5.5 High/Medium additional pilot plan](docs/research/OPUS55-PILOT-PLAN.en.md): planned, not executed, date undecided. Not permission to start.
+Each target group (TG) serves one zone. If a group loses all healthy targets, the design calls a control API to stop sending it traffic. **What happens if that API is unavailable too?** The surviving zone’s capacity and the switchover time still need testing.
 
-## Which record to trust
+[Provider comparison and architecture](experiments/astra63-pilot/2026-12-19-high/frozen-answer/design-02.md) · [Cost model](experiments/astra63-pilot/2026-12-19-high/frozen-answer/design-03.md) · [Test plan](experiments/astra63-pilot/2026-12-19-high/frozen-answer/design-04.md)
 
-- **Latest within D1-D5:** D5 (2 Oct 2026, independent review).
-- **Historical appendices:** the September A/B/C-1 workflow stages and the D1–D4 trials. The letters A/B/C are historical workflow stages, not the two research phases.
-- **Separately unscored:** the requirements changed on 2 Oct (90-day backups, 14-day PITR, automated regional recovery, and others) in the [final report](docs/reports/2026-10-02-final/FINAL-REPORT.en.md). They were not D5 input, and their existence is not evidence of a pass.
-- **Reported context only:** a separate fresh-trial score of 73, known only from the publication handoff. It is excluded from the D1–D5 series.
+## Would two more points be enough?
 
-## Caveats
+**Raising Cost from 3 to 4 would bring the total to 80. The design would still fall short.** Acceptance requires at least 80 points, at least 3/5 in all 11 categories, at least 4/5 in six mandatory categories, no unresolved critical blockers (P0) and all six gates passed.
 
-Model names are requested settings, not verified runtimes. D5 requested a Sol High designer and a Sol Medium reviewer, and the actual models and settings are UNKNOWN. The results therefore show neither a causal model comparison nor the limits of current frontier models.
+- **Cost scored 3/5.** The assumed monthly cost of ¥76,070 rises to ¥109,541 if both dollar costs and the yen conversion rate increase by 20%. Actual rates and full-scale recovery drill costs remain unknown.
+- **G3 is on hold.** The design lacks a complete record of when every copy disappears, including external mail history and the deletion ledger itself.
+- **G4 is on hold.** If automatic failover fails overnight, the design leaves open who can respond, how quickly and which failures can recover without staff.
 
-Historical experiment reports, evaluation records, and frozen publication packages are preserved. The older B and C-1 navigation guides now point here. Older wording about next actions in archival reports is historical, not current authorization.
+Scalability and observability both scored 5/5. One assessment of requirements relied on scoring details only the evaluator received. The [full report](experiments/astra63-pilot/2026-12-19-high/README.md) preserves the score and explains this limitation.
 
-## 21 October 2026: new pilot and additional independent review
+## Past experiments
 
-[Comparison report (Japanese)](experiments/opus55-pilot/2026-10-21-high/COMPARISON.ja.md): the same frozen answer received 83/100 in the original independent review and 68/100 in one additional Codex review. Neither passed all fixed acceptance conditions; production adoption remains unapproved. The additional reviewer was blinded to author identity and previous scores. Requested reviewer: GPT-6.1 Sol / Medium; observed runtime model and effort: UNKNOWN. The difference does not establish design/model superiority. This pilot is separate from D1–D5. The planned/not-executed label above describes the earlier plan; see the comparison for execution records.
+| Date in 2026 | How to read the result |
+| --- | --- |
+| 8–13 Sep | Self-assessed [AWS design A](experiments/A/final-report.md) rose from 61 to 65. [Multi-cloud B](experiments/B/final-report.md) scored 66. [C-1](evaluation/C-1-console-readonly-check-run.md) stopped incomplete after a read-only console check. No changes were made. |
+| 1–2 Oct | The [inherited D1–D5 designs](docs/reports/2026-10-02-d5/DISCUSSION.en.md) scored 53 → 72 → 69 → 78 → 77. D4 peaked at 78. [D5](docs/reports/2026-10-02-d5/FINAL-REPORT.en.md) ended with Cost at 3 and [G3 and G4 on hold](docs/reports/2026-10-02-d5/evidence/independent-review-D5/gates.csv). |
+| 21 Oct | Two reviews of [one frozen Opus 5.5 High answer](experiments/opus55-pilot/2026-10-21-high/COMPARISON.ja.md) gave 83 and 68. Neither review cleared every condition. |
+| 19 Dec | A [fresh Astra 6.3 High design](experiments/astra63-pilot/2026-12-19-high/README.md) scored 78 using the October 21 task and a different reviewer. |
+
+Self-assessments, inherited designs and fresh trials use different methods. Model names denote requested settings. The results cannot rank models. A separate score of 73 reported only in a handoff and the [unscored October 2 addendum](docs/reports/2026-10-02-final/FINAL-REPORT.en.md) are outside D1–D5.
+
+## Sources
+
+- [September and October methods](docs/research/METHODS-RESULTS.en.md) · [Evidence index](docs/research/EVIDENCE.en.md) · [Original Opus pilot plan](docs/research/OPUS55-PILOT-PLAN.en.md)
+- [Astra trial manifest](experiments/astra63-pilot/2026-12-19-high/manifest.json) · [Original assessment](experiments/astra63-pilot/2026-12-19-high/review/review.md) · [Recalculate the score](experiments/astra63-pilot/2026-12-19-high/verify.py)
+
+The October and December scores cover design documents. No live infrastructure was deployed in these trials. Performance, recovery, deletion, billing and legal compliance remain unverified. Historical approvals do not authorize new operations.

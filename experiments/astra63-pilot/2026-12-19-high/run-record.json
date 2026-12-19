@@ -1,0 +1,93 @@
+{
+  "trial": "ASTRA63-HIGH-02",
+  "date_local": "2026-12-19",
+  "zone": "Asia/Tokyo",
+  "unit": "one completed design, one separate assessment, no pooled scores",
+  "milestones": [
+    [
+      "20:25:42",
+      "3d50654",
+      "Trial 01 registered"
+    ],
+    [
+      "20:30:27",
+      null,
+      "Trial 01 fragment last written"
+    ],
+    [
+      "20:34:23",
+      null,
+      "Cancellation verified after host restart. No surviving designer session, no submitted answer, no review."
+    ],
+    [
+      "20:34:54",
+      "bc02553",
+      "Replacement registered after request to resume or restart. Original fragment and manifest archived."
+    ],
+    [
+      "20:44:52",
+      null,
+      "Last design file written"
+    ],
+    [
+      "20:45:10",
+      "6bb82f8",
+      "Answer frozen and matched to the evaluator copy"
+    ],
+    [
+      "20:46:48",
+      null,
+      "Review files written"
+    ],
+    [
+      "20:47:00",
+      "181f853",
+      "Review frozen"
+    ]
+  ],
+  "timing": "Local Git commit and filesystem times (JST, second resolution). Registration to design freeze ~10m16s; freeze to review archive ~1m50s. Includes handoffs. Exact active model time UNKNOWN.",
+  "requested": {
+    "designer": "gpt-6.3-astra / high",
+    "evaluator": "gpt-6.3-astra / medium"
+  },
+  "observed": {
+    "tool": "native spawn_agent, fork_turns=none twice in completed trial",
+    "outcome": "Both calls completed. No model or effort fallback requested.",
+    "runtime_model_attestation": "UNKNOWN",
+    "effective_effort": "UNKNOWN",
+    "tokens": "UNKNOWN",
+    "billing": "UNKNOWN",
+    "limit": "120000 characters",
+    "answer_characters": 29305,
+    "extra_cloud_resources_created": 0,
+    "cloud_console_sessions": 0
+  },
+  "boundaries": {
+    "designer": "One supplied prompt read via Get-Content. Write/Edit via apply_patch. Own answer read allowed. No rubric, gate text, October revisions, previous trials or external references provided.",
+    "evaluator": "Get-Content for task, five reference files and four frozen answer files. Write three original review files via apply_patch. No requested design model, effort, past grades or prior answers provided.",
+    "isolation": "Neither role inherited the manager conversation. File access was restricted by instructions on a shared host. No independent system-level access audit. The manager had seen prior results but did not grade or advise the roles.",
+    "disclosure": "Published task packets, role boundaries, outputs and milestones. No private reasoning, personal chat transcript, local configuration, credentials or cloud artifacts."
+  },
+  "interventions": {
+    "new_business_answers": 0,
+    "design_hints": 0,
+    "manual_design_edits": 0,
+    "approval": "Owner requested the experiment, separate design and assessment agents, then a bilingual publication with normal PR merge. No operational permission inferred.",
+    "restart": "One host interruption before evaluation. No substantive feedback. The replacement had no access by instruction to that fragment.",
+    "human_minutes": "UNKNOWN",
+    "human_grades": 0
+  },
+  "checks": {
+    "result": 78,
+    "strictly_above_80": false,
+    "passed": false,
+    "production": "HOLD",
+    "P0_answer": false,
+    "P0_adoption": [
+      "OWNER",
+      "SOURCE",
+      "LIVE"
+    ],
+    "evaluator_input_difference": "The full evaluation subsection is absent from the designer packet. See the V1 caveat in the report."
+  }
+}

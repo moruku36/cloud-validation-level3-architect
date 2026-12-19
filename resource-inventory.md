@@ -1,5 +1,9 @@
 # 残存リソース・費用
 
+## 2026-12-19　Astra 6.3 机上実験
+
+[設計と採点](experiments/astra63-pilot/2026-12-19-high/README.ja.md)のみ。クラウド接続・IaC実行なし。今回の作成・変更・削除は各0件で、本試行に削除期限を設定する資源はない。既存環境・請求は照会していない。設計中の月額は仮定に基づく試算で、実験の支出や実請求とは別。AIの利用料は未確認。
+
 ## C-1 Console read-only現在状態確認（2026-09-13、最新）
 
 Console分類でOrganizationsの実在、対象accountがmember、組織機能がall featuresであることを2026-09-13 09:33:59 JST以降のread-only閲覧で確認した。名称・IDは保存していない。Identity Center instance/store/portal、user/group、Permission Set、assignment、予約IAM Role、CloudTrail、配信先、請求、その他資源は未確認。20分枠超過により`INCOMPLETE`で停止した。Console生成read trafficあり（正確な内部API回数は未確認）、設定・資源変更なし。計画資源やaccount全体の残存を確認した記録ではない。

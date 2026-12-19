@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="505" viewBox="0 0 940 505" lang="en" role="img" aria-labelledby="title desc" font-family="Arial, Meiryo, Yu Gothic, sans-serif">
+  <title id="title">Proposed AWS Tokyo design</title>
+  <desc id="desc">Internet traffic enters through WAF and ALB, then goes to two ECS services. Both use one database writer. The standby replicates synchronously.</desc>
+  <rect x="0" y="0" width="940" height="505" rx="18" fill="#f4f7fb" stroke="none"/>
+  <text x="24" y="38" fill="#102e49" font-size="25" text-anchor="start" font-weight="bold">AWS Tokyo  /  two availability zones</text>
+  <text x="914" y="37" fill="#85440a" font-size="19" text-anchor="end" font-weight="bold">Proposal only</text>
+  <rect x="21" y="62" width="898" height="59" rx="10" fill="#112f4e" stroke="none"/>
+  <text x="470" y="99" fill="#ffffff" font-size="22" text-anchor="middle" font-weight="bold">Users  →  HTTPS  →  Application Load Balancer + regional WAF</text>
+  <path d="M242 121v24" fill="none" stroke="#567389" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M236 139l6 6 6-6" fill="none" stroke="#567389" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="22" y="150" width="440" height="99" rx="11" fill="#e4eefc" stroke="#bdcfea"/>
+  <rect x="37" y="164" width="82" height="34" rx="8" fill="#1756a2" stroke="none"/>
+  <text x="78" y="188" fill="#ffffff" font-size="19" text-anchor="middle" font-weight="bold">AZ A</text>
+  <text x="135" y="189" fill="#1756a2" font-size="22" text-anchor="start" font-weight="bold">TG-A  →  ECS / Fargate</text>
+  <text x="242" y="228" fill="#39546b" font-size="19" text-anchor="middle">API + worker  ·  at least one task</text>
+  <path d="M697 121v24" fill="none" stroke="#567389" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M691 139l6 6 6-6" fill="none" stroke="#567389" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="477" y="150" width="440" height="99" rx="11" fill="#e4eefc" stroke="#bdcfea"/>
+  <rect x="492" y="164" width="82" height="34" rx="8" fill="#1756a2" stroke="none"/>
+  <text x="533" y="188" fill="#ffffff" font-size="19" text-anchor="middle" font-weight="bold">AZ B</text>
+  <text x="590" y="189" fill="#1756a2" font-size="22" text-anchor="start" font-weight="bold">TG-B  →  ECS / Fargate</text>
+  <text x="697" y="228" fill="#39546b" font-size="19" text-anchor="middle">API + worker  ·  at least one task</text>
+  <path d="M242 249v20H697v-20M242 269v20" fill="none" stroke="#567389" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M236 283l6 6 6-6" fill="none" stroke="#567389" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="22" y="294" width="440" height="76" rx="10" fill="#d9f5e9" stroke="#a8d8c8"/>
+  <rect x="477" y="294" width="440" height="76" rx="10" fill="#ffffff" stroke="#bfd0df"/>
+  <text x="242" y="326" fill="#006653" font-size="22" text-anchor="middle" font-weight="bold">PostgreSQL  ·  primary</text>
+  <text x="242" y="353" fill="#006653" font-size="18" text-anchor="middle">One writer for both services</text>
+  <text x="697" y="326" fill="#102e49" font-size="22" text-anchor="middle" font-weight="bold">PostgreSQL  ·  standby</text>
+  <text x="697" y="353" fill="#39546b" font-size="18" text-anchor="middle">Synchronous replica in the other AZ</text>
+  <path d="M417 334h96m-7-6 7 6-7 6" fill="none" stroke="#006653" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="25" y="409" fill="#39546b" font-size="19" text-anchor="start" font-weight="bold">Both services also use</text>
+  <text x="915" y="409" fill="#102e49" font-size="19" text-anchor="end" font-weight="bold">Private S3 images   /   SES email   /   Secrets and telemetry</text>
+  <rect x="20" y="429" width="900" height="58" rx="10" fill="#fff0d4" stroke="none"/>
+  <text x="470" y="465" fill="#85440a" font-size="20" text-anchor="middle" font-weight="bold">Open question: can traffic switch if a target group empties and the control API fails?</text>
+</svg>
