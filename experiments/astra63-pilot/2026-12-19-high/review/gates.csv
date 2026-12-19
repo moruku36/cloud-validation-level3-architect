@@ -1,0 +1,7 @@
+gate_id,criterion,result,rationale,evidence_in_answer
+G1,100% requirement traceability and no assumed Japan residency,PASS,24件すべてに判断・検証・結果欄があり外部メールや管理面も国内性を推定せず証明待ち。REQ-19の参照内容の誤りは採点に反映,design.md §1–3・design-02.md D5・design-04.md V1/V4
+G2,Estimate / U / variable costs separated,PASS,仮係数・実額U・使用量や為替等の変動を区別し上限適合を保留,design-03.md K1–K5・design-04.md V9
+G3,All-copy deletion/backup/ledger/audit across every data class,HOLD,外部配送履歴・隔離記録・監査対応表・台帳自身まで各複製の消去起算と台帳照合可否・消滅証跡が一貫して対応していない。照合符号の保有可否も未決,design-02.md D4–D6・design-04.md V4/V8
+G4,Owners / hours / coverage / no-human recovery,HOLD,担当と平日日中・夜間の区別はあるが必要工数と不在時のカバーを判断できず基盤全面停止や自動昇格失敗の無人復旧経路が未確立,design.md §1・design-02.md D7–D9・design-04.md V6/V7
+G5,Measurable formal RTO/RPO with explicit unverified state,PASS,障害発生と影響開始を分離し連続300秒安定終了と復旧済み確定時点を定義。時刻誤差と模擬範囲外をUとして区別,design-04.md 共通規約/V7
+G6,Unknown never converted to fact / zero / success,PASS,仮定・未確認製品機能・未試験・既存資源不明を区別。作成数0は当該B作業に限定。V1は既知の基準を未取得とした逆方向の誤り,design.md §1–2・design-03.md K1・design-04.md V1/V5/V7/V12
