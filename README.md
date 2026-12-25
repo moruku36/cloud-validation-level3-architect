@@ -54,4 +54,6 @@ Self-assessments, inherited designs and fresh trials use different methods. Mode
 - [September and October methods](docs/research/METHODS-RESULTS.en.md) · [Evidence index](docs/research/EVIDENCE.en.md) · [Original Opus pilot plan](docs/research/OPUS55-PILOT-PLAN.en.md)
 - [Astra trial manifest](experiments/astra63-pilot/2026-12-19-high/manifest.json) · [Original assessment](experiments/astra63-pilot/2026-12-19-high/review/review.md) · [Recalculate the score](experiments/astra63-pilot/2026-12-19-high/verify.py)
 
+- [Planned harness comparison on held-out scenarios](docs/research/HARNESS-COMPARISON-PLAN.en.md) (RSIBench-inspired; not yet run)
+
 The October and December scores cover design documents. No live infrastructure was deployed in these trials. Performance, recovery, deletion, billing and legal compliance remain unverified. Historical approvals do not authorize new operations.

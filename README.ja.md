@@ -54,4 +54,6 @@
 - [9〜10月の方法と結果](docs/research/METHODS-RESULTS.ja.md) · [出典と証拠の索引](docs/research/EVIDENCE.ja.md) · [Opus試行の当初計画](docs/research/OPUS55-PILOT-PLAN.ja.md)
 - [今回の実験条件](experiments/astra63-pilot/2026-12-19-high/manifest.json) · [独立評価の原文](experiments/astra63-pilot/2026-12-19-high/review/review.md) · [得点の再計算](experiments/astra63-pilot/2026-12-19-high/verify.py)
 
+- [未見課題でのハーネス比較計画](docs/research/HARNESS-COMPARISON-PLAN.ja.md)（RSIBenchを参考にした未実施の計画）
+
 10月と12月の採点対象は設計文書です。クラウドは構築せず、性能・復旧・削除・請求額・法令適合は実証していません。過去の記録にある実行手順や承認は、現在の操作許可を意味しません。
