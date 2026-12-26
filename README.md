@@ -46,6 +46,7 @@ Scalability and observability both scored 5/5. One assessment of requirements re
 | 1–2 Oct | The [inherited D1–D5 designs](docs/reports/2026-10-02-d5/DISCUSSION.en.md) scored 53 → 72 → 69 → 78 → 77. D4 peaked at 78. [D5](docs/reports/2026-10-02-d5/FINAL-REPORT.en.md) ended with Cost at 3 and [G3 and G4 on hold](docs/reports/2026-10-02-d5/evidence/independent-review-D5/gates.csv). |
 | 21 Oct | Two reviews of [one frozen Opus 5.5 High answer](experiments/opus55-pilot/2026-10-21-high/COMPARISON.ja.md) gave 83 and 68. Neither review cleared every condition. |
 | 19 Dec | A [fresh Astra 6.3 High design](experiments/astra63-pilot/2026-12-19-high/README.md) scored 78 using the October 21 task and a different reviewer. |
+| 25–26 Dec | [Swarm grading calibration](docs/research/SWARM-GRADING-CALIBRATION.en.md): 24 repeated gradings of two frozen answers; 11→3 split places after clarifying readings. No full pass established; third-answer calibration 6/18, results not inspected. |
 
 Self-assessments, inherited designs and fresh trials use different methods. Model names denote requested settings. The results cannot rank models. A separate score of 73 reported only in a handoff and the [unscored October 2 addendum](docs/reports/2026-10-02-final/FINAL-REPORT.en.md) are outside D1–D5.
 
