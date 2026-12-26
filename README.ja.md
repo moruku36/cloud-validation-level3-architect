@@ -46,6 +46,7 @@
 | 10月1〜2日 | [前の設計を引き継いだD1〜D5](docs/reports/2026-10-02-d5/DISCUSSION.ja.md)は53→72→69→78→77点。最高はD4、[最終のD5](docs/reports/2026-10-02-d5/FINAL-REPORT.ja.md)は費用が3、[G3とG4が保留](docs/reports/2026-10-02-d5/evidence/independent-review-D5/gates.csv)でした。 |
 | 10月21日 | [Opus 5.5 High の新規試行](experiments/opus55-pilot/2026-10-21-high/COMPARISON.ja.md)では同じ答案に対して83点と68点。両評価とも総合不合格でした。 |
 | 12月19日 | [Astra 6.3 High の新規試行](experiments/astra63-pilot/2026-12-19-high/README.ja.md)は78点。10月21日と同じ課題を使い、別の評価者が採点しました。 |
+| 12月25〜26日 | [Swarmの採点校正](docs/research/SWARM-GRADING-CALIBRATION.ja.md)：2凍結答案の反復採点24件、読み方明確化後に不一致11→3。完全合格の実証なし、第3答案6/18件（採点内容未閲覧）。 |
 
 自己採点・継承設計・新規設計を一つの順位表として扱えません。モデル名は指定値で、各試行の実行環境や評価者は異なります。引継ぎ資料だけにある別試行の73点と、[10月2日の追加要件](docs/reports/2026-10-02-final/FINAL-REPORT.ja.md)（未採点）はD系列に含めていません。
 
